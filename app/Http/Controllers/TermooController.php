@@ -10,16 +10,11 @@ class TermooController extends Controller
 {
     private $arquivoJogos = 'jogos.json';
 
-    // Função auxiliar para carregar as palavras do dicionário oficial
+    //Ajuda a carregar o dicionario
    private function carregarDicionario()
     {
         // Alinha o caminho para ler o arquivo palavras.txt que está na sua pasta storage/app/
         $caminhoArquivo = storage_path('app/palavras.txt');
-
-       /* if (!file_exists($caminhoArquivo)) {
-            // Fallback caso o arquivo suma
-            return ["carro", "casas", "pedra", "verde", "praia", "folha", "termo"];
-        }*/
 
         $conteudo = file_get_contents($caminhoArquivo);
 
@@ -33,9 +28,6 @@ class TermooController extends Controller
         if (!empty($matches[1])) {
             return array_map('mb_strtolower', $matches[1]);
         }
-
-        // Fallback de contingência caso a regex falhe na estrutura
-       // return ["carro", "casas", "pedra", "verde", "praia", "folha", "termo"];
     }
 
     private function carregarJogos()
