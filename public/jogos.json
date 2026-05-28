@@ -1,0 +1,11 @@
+{
+    "c32413c0-f89e-4bfe-84bc-dddfb13f39a4": {
+        "palavra": "termo",
+        "tentativas": 1
+    },
+    "fe02fb5c-5485-4a18-b60b-ed480ce144c4": {
+        "palavra": "folha",
+        "tentativas": 2,
+        "status": "em_andamento"
+    }
+}
